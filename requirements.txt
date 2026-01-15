@@ -1,0 +1,8 @@
+sqlalchemy
+snowflake-sqlalchemy
+snowflake-connector-python
+langchain
+euriai
+python-dotenv
+streamlit
+pandas
